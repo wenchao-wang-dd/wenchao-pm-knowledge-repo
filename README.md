@@ -1,4 +1,4 @@
-# PM Dev OS
+# Product Development OS
 
 A plug-and-play operating system for product development teams. Clone this repo, fill in your team's context, and start shipping faster.
 
