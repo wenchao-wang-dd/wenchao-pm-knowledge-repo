@@ -49,5 +49,3 @@ data-science/
 - Note any table/column gotchas that trip people up
 
 ## Patterns & Learnings
-
-*This section auto-updates as DS work surfaces new patterns.*

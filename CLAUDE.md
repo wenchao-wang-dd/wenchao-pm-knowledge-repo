@@ -26,12 +26,12 @@ This repo is the shared operating system for your product team. It contains all 
 ├── team/
 │   ├── people.md              # Org chart and roles
 │   ├── rituals.md             # All recurring meetings
-│   └── channels.md            # Slack channels
+│   └── channels.md            # Slack channels (auto-generated from config/morning-sync.md)
 ├── product/
 │   ├── CLAUDE.md              # PM workflows: briefs, PRDs, updates
 │   ├── overview.md            # What the product is, how it works, strategy
 │   ├── terminology.md         # Glossary of terms
-│   └── metrics.md             # How we measure success
+│   └── metrics.md             # Metric definitions (no current values — see dashboards)
 ├── roadmap/
 │   └── CLAUDE.md              # Roadmap sources, update workflow
 ├── projects/                  # One folder per active project
@@ -142,6 +142,12 @@ When a newer decision supersedes an older one in `decisions.md`, strike through 
 ### Google Docs as Source of Truth
 Google Docs are the living source of truth. Markdown files in this repo are point-in-time snapshots. Always link the source Google Doc at the top of any CONTEXT.md or brief, and note that the Google Doc may contain comments and updates not reflected in the markdown. When prompted to refresh a file, re-read the Google Doc and update the markdown.
 
+### Channels Registry
+`team/channels.md` is auto-generated from `config/morning-sync.md`. Morning-sync is the single source of truth for Slack channels, IDs, and project mappings. When channels change in morning-sync, regenerate channels.md to match. Do not manually edit channels.md independently.
+
+### Freshness Timestamps
+Key reference files should carry a `> Last reviewed: YYYY-MM-DD` line at the top. This helps readers assess staleness without checking git blame. Recommended for: `product/overview.md`, `product/metrics.md`, `product/terminology.md`, `team/people.md`, `team/rituals.md`, and any roadmap/goaling files.
+
 ### Knowledge Propagation
 When digesting new information (meeting notes, briefs, Slack, docs), check it against existing files (`product/overview.md`, `roadmap/`, relevant project CONTEXT.md) and update any files that are now stale. Don't just accumulate — self-correct.
 
@@ -177,12 +183,12 @@ When a task completes, auto-unblock dependents: check each downstream task's pre
 
 ### Engineering
 - **Within projects:** Contribute rfc-frontend.md, rfc-backend.md, decisions.md, truths.md
-- **Team-wide:** Maintain engineering/codebase-guide.md, add rituals and channels to team/
+- **Team-wide:** Add rituals and channels to team/, document on-call and incidents
 - See `engineering/CLAUDE.md` for contribution guide
 
 ### Design
 - **Within projects:** Contribute designs.md, Figma links, design notes, edge cases
-- **Team-wide:** Maintain design/component-patterns.md, Figma structure conventions
+- **Team-wide:** Document Figma structure conventions
 - See `design/CLAUDE.md` for contribution guide
 
 ### Data Science

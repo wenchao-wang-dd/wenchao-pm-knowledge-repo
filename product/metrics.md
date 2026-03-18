@@ -1,5 +1,7 @@
 # Metrics
 
+> **This file defines what each metric means — not current values.** For live numbers, check your dashboards. For goaling targets, see the roadmap.
+
 How we measure success. Group by category so there's no ambiguity about what we track and why.
 
 ---

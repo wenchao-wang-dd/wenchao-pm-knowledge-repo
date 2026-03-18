@@ -1,6 +1,6 @@
 # Slack Channels
 
-Register every Slack channel your team uses. The morning sync skill reads this file to know what to scan.
+> **Auto-generated from `config/morning-sync.md`.** The morning-sync config is the single source of truth for channel IDs and project mappings. This file is a human-readable view. When channels change, update morning-sync.md and regenerate this file.
 
 ---
 

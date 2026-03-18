@@ -31,9 +31,13 @@ This is the single document that explains what your product is. Update it as str
 
 ## Scale
 
+> **Snapshot — see dashboards for current numbers.** Add a `> Last reviewed: YYYY-MM-DD` line when you update this section.
+
 [Current numbers — users, transactions, revenue, whatever matters for your product.]
 
 ## Performance
+
+> **Snapshot — see dashboards for current numbers.**
 
 [How is the product doing against key metrics? See `metrics.md` for definitions.]
 

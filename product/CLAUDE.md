@@ -34,6 +34,9 @@ This file defines how the Product team works within this repo. It is a living do
 - Always show proposed changes for approval before writing.
 - Do not assume launch dates — confirm from primary sources.
 
-## Patterns & Learnings
+### Review Feedback (review-taste.md)
+- After any brief/design/ship review, capture recurring feedback patterns in `product/review-taste.md`.
+- Track: reviewer-specific patterns, recurring themes, principles that emerge over multiple reviews.
+- This builds institutional knowledge about what leadership cares about, so future deliverables are better the first time.
 
-*This section auto-updates as product work sessions surface new patterns. Add learnings about what works, what doesn't, and tool-specific quirks here.*
+## Patterns & Learnings
